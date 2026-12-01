@@ -151,7 +151,52 @@ body {
   background: #e5e7eb;
 }
 
-/* ── Husky SVG en hero ────────────────────────────────────── */
+/* ── Foto real Draco en hero ──────────────────────────────── */
+.hero-img-blob {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.hero-img-blob::before {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  background: radial-gradient(ellipse at 60% 60%, #ffe8d6 0%, #ffd4b8 50%, transparent 80%);
+  border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%;
+  z-index: 0;
+}
+
+.hero-draco-img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  border-radius: 40% 40% 30% 30% / 30% 30% 50% 50%;
+  object-fit: cover;
+  object-position: center top;
+  filter: drop-shadow(0 16px 40px rgba(255,107,53,0.25));
+}
+
+.hero-deco {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  font-size: 1.4rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero-deco-1 { top: 10%; right: 5%;  color: #ff8c42; font-size: 1.6rem; animation-delay: 0s; }
+.hero-deco-2 { top: 55%; right: -2%; color: #ff8c42; font-size: 1rem;   animation-delay: 1s; }
+.hero-deco-3 { top: 15%; left: 5%;   font-size: 1.3rem; animation-delay: 0.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* ── Husky SVG ────────────────────────────────────────────── */
 .hero-image {
   display: flex;
   justify-content: center;
