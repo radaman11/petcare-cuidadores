@@ -113,10 +113,10 @@ export default function App() {
 
         <div className="hero-image">
           <div className="hero-img-blob">
-            {/* destellos decorativos */}
             <span className="hero-deco hero-deco-1">✦</span>
             <span className="hero-deco hero-deco-2">✦</span>
             <span className="hero-deco hero-deco-3">❤️</span>
+            <span className="hero-deco hero-deco-4">🐾</span>
             <img
               src="draco.jpg"
               alt="Draco, husky siberiano con pañoleta azul"
