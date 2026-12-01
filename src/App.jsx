@@ -75,13 +75,14 @@ export default function App() {
       {/* ── HERO ── */}
       <section className="hero">
         <div className="hero-text">
-          <div className="hero-badge">🐾 Una Huella en Común</div>
+          <div className="hero-brand">🐾 Una Huella en Común</div>
+          <p className="hero-claim">El lugar donde tu perro es familia</p>
           <h1 className="hero-title">
-            Tu mascota siempre<br/>
-            en las <span className="hero-highlight">mejores manos</span>
+            Tu mascota siempre en las{' '}
+            <span className="hero-highlight">mejores manos</span>
           </h1>
           <p className="hero-subtitle">
-            Encuentra cuidadores de confianza, con amor<br/>
+            Encuentra cuidadores de confianza, con amor
             y experiencia para tu perro.
           </p>
           <div className="hero-actions">
@@ -117,7 +118,7 @@ export default function App() {
             <span className="hero-deco hero-deco-2">✦</span>
             <span className="hero-deco hero-deco-3">❤️</span>
             <img
-              src="draco.png"
+              src="draco.jpg"
               alt="Draco, husky siberiano con pañoleta azul"
               className="hero-draco-img"
             />
